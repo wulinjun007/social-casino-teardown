@@ -1,0 +1,109 @@
+[
+  {
+    "t": "断供即断流",
+    "en": "DRY → STORE",
+    "games": [
+      "Coin Master",
+      "MONOPOLY GO!",
+      "Cash Frenzy",
+      "Jackpot Master",
+      "Lightning Link"
+    ],
+    "why": "资源耗尽是付费意愿最高的时刻，断供点被直接接到商店或购买提示上。代价是会话总以最糟的情绪收尾。",
+    "how": "断供前 N 步触发「续玩预案」（好友、任务、小游戏三条免费路）；断供时先结算今日高光与明日可领，商店放第三位。",
+    "best": "Lotsa Slots 的 Reward Storage Bag：奖励先收进收纳袋，减少打断。"
+  },
+  {
+    "t": "弹窗与促销轰炸",
+    "en": "POPUP BUDGET",
+    "games": [
+      "全部 10 款",
+      "Cash Frenzy（连弹 5 个）",
+      "Lightning Link（只增不减）",
+      "Top Tycoon（吸钱海绵）"
+    ],
+    "why": "活动、赛季、促销各自为政，没有统一的提示预算；促销被当成唯一变现杠杆，登录、断档、赛后全被拦截。",
+    "how": "弹窗排队、一次只出一个；每日上限 3 个；只在停手 ≥8 秒或断档时触发；关闭按钮位置固定。",
+    "best": "暂无完整标杆，是品类最普遍的缺口。"
+  },
+  {
+    "t": "收集无保底",
+    "en": "NO PITY",
+    "games": [
+      "MONOPOLY GO!",
+      "Coin Master",
+      "Slotomania",
+      "Crazy Fox",
+      "Top Tycoon"
+    ],
+    "why": "集卡靠纯随机，差最后一张时掉率不变；金卡交易受时限（Blitz 每次只开 2 张，Crazy Fox 的 Wild Card 24 小时过期）。",
+    "how": "临近保底：差 ≤2 张时掉率递增，N 次必出；重复件统一折算成可兑换货币；金卡给合成路径。",
+    "best": "Lotsa Slots 的 Stamps Exchange；MONOPOLY GO! 的 Wild Sticker（万能卡）。"
+  },
+  {
+    "t": "随机套随机",
+    "en": "RIGGED FEELING",
+    "games": [
+      "MONOPOLY GO!",
+      "Lightning Link",
+      "Cash Frenzy",
+      "Crazy Fox（越玩越难）",
+      "Top Tycoon（200 转无奖励）"
+    ],
+    "why": "骰步、转轴、奖池、卡包多层随机叠加且互不保底；资源越多越难出好结果，玩家把落差归因为「被操控」。",
+    "how": "新手加成透明化，落差平滑过渡；任务类随机加保底（连续 N 次未出必出）；大奖后不立刻压低体验。",
+    "best": "MONOPOLY GO! 的社区投票选 Blitz 卡：让玩家对随机有一点发言权。"
+  },
+  {
+    "t": "黑帽过载",
+    "en": "BLACK-HAT OVERLOAD",
+    "games": [
+      "Slotomania（Sloto Club）",
+      "Lotsa Slots（VIP Boom Day）",
+      "Crazy Fox（VIP 15 级）",
+      "Top Tycoon（逼氪弹窗）"
+    ],
+    "why": "掉级、收回特权、限时交易、连轴活动短期转化很强，但每用一次都在透支信任：玩家感到的是损失。",
+    "how": "等级只升不降，周期点数只决定当期加成；特权「可续」不「收回」；限时给出下一次时间表。",
+    "best": "MONOPOLY GO! 的 Net Worth：永久成长线，只升不降。"
+  },
+  {
+    "t": "社交变成压力源",
+    "en": "SOCIAL PRESSURE",
+    "games": [
+      "Crazy Fox（Club 踢人）",
+      "MONOPOLY GO!（Partner 凑人）",
+      "Coin Master（攻击/抢劫）",
+      "Cash Frenzy（Cash Go）"
+    ],
+    "why": "掠夺直接制造资源缺口（可变现），赛事又用淘汰线逼人：Club 踢不达标的免费玩家，Partner 必须凑满人。",
+    "how": "Club 奖励按全员门槛结算、不设淘汰线；赛事分段并加任务分；Partner 可换人或系统补位。",
+    "best": "Top Tycoon 把「帮队友几次」写进建设任务：合作成为正向目标。"
+  },
+  {
+    "t": "承诺不可靠",
+    "en": "BROKEN PROMISES",
+    "games": [
+      "Crazy Fox（扣款不符）",
+      "Top Tycoon（更新清档）",
+      "Cash Frenzy（付费后没了广告）",
+      "Jackpot Master（买量）"
+    ],
+    "why": "付费、看广告、更新版本，都是玩家付出后的「承诺」；扣款不符、清档、虚假广告让信任一次性崩塌。",
+    "how": "扣款前二次确认、60 秒未到账自动补发；更新可回滚；买量承诺做成可兑现的任务。",
+    "best": "暂无标杆。Cash Frenzy 的诉讼和解条款已把「缩短破产等待」列为整改项。"
+  },
+  {
+    "t": "同质化，第二条线要做真",
+    "en": "ONE-TRICK LOOP",
+    "games": [
+      "House of Fun（同门同质）",
+      "Jackpot Master（沉淀薄）",
+      "Crazy Fox（核心同 CM）",
+      "Top Tycoon（大亨外壳买量）"
+    ],
+    "why": "核心循环都是「转→随机→建设」，差异靠主题外壳降低买量成本；外壳不做实，玩家进来就觉得「和广告不一样」。",
+    "how": "把主题做成真正的第二条线：Top Tycoon 把「转几次、帮队友几次」写进建设任务，是正面例子。",
+    "best": "Top Tycoon 的地块任务：建设、转盘、社交互为闸门。"
+  }
+]

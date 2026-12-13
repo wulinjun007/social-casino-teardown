@@ -1,0 +1,488 @@
+{
+  "updated": "2026-12-14",
+  "retrieved": "2026-12-14",
+  "loops": {
+    "slotomania": {
+      "steps": [
+        "转轴结算",
+        "金币",
+        "集卡册",
+        "Clan 部落"
+      ],
+      "end": "余额耗尽",
+      "next": "促销弹窗 · 会员 · Dash 任务"
+    },
+    "lightning": {
+      "steps": [
+        "转轴",
+        "Hold & Spin",
+        "四级大奖",
+        "15 天期任务"
+      ],
+      "end": "余额耗尽",
+      "next": "15 分钟奖励 · 广告位 · 礼包"
+    },
+    "cashfrenzy": {
+      "steps": [
+        "转轴",
+        "金币",
+        "邮票集册",
+        "建王国 · 偷好友"
+      ],
+      "end": "破产",
+      "next": "长等待 · 连弹促销窗"
+    },
+    "lotsa": {
+      "steps": [
+        "250+ 机台",
+        "金币",
+        "奖杯 · 宠物 · 大亨",
+        "整点奖 → 转盘"
+      ],
+      "end": "金币耗尽",
+      "next": "连续购买提示 · 奖励收纳袋"
+    },
+    "crazyfox": {
+      "steps": [
+        "3 轴转盘",
+        "掠夺 / 攻击",
+        "建村庄",
+        "锦标赛"
+      ],
+      "end": "加载卡住",
+      "next": "购买礼包 · 23 小时限购宝箱"
+    },
+    "toptycoon": {
+      "steps": [
+        "转盘",
+        "掠夺 / 攻击",
+        "建乐园",
+        "通行证任务"
+      ],
+      "end": "领奖前闪退",
+      "next": "强制广告 · 体力礼包"
+    },
+    "hof": {
+      "steps": [
+        "转轴",
+        "金币",
+        "Races 竞速赛",
+        "Album 收集册"
+      ],
+      "end": "余额耗尽",
+      "next": "促销弹窗 · 每日任务"
+    },
+    "jackpotmaster": {
+      "steps": [
+        "转轴",
+        "大奖跳字",
+        "四类副玩法",
+        "多档奖池"
+      ],
+      "end": "金币耗尽",
+      "next": "购买提示 · 兑换码"
+    },
+    "coinmaster": {
+      "steps": [
+        "3 轴转盘",
+        "金币",
+        "村庄建设",
+        "攻击 / 抢劫"
+      ],
+      "end": "转数耗尽",
+      "next": "体力礼包 · 下一档活动"
+    },
+    "monopolygo": {
+      "steps": [
+        "掷骰走格",
+        "拿钱",
+        "地标建设",
+        "Shutdown / Heist"
+      ],
+      "end": "骰子耗尽",
+      "next": "骰子包 · 贴纸包 · 锦标赛"
+    }
+  },
+  "sources": {
+    "slotomania": [
+      {
+        "k": "官方",
+        "t": "Slotomania 官网",
+        "u": "https://slotomania.com"
+      }
+    ],
+    "lightning": [
+      {
+        "k": "官方",
+        "t": "Product Madness 官网（发行商）",
+        "u": "https://www.productmadness.com"
+      }
+    ],
+    "cashfrenzy": [
+      {
+        "k": "商店",
+        "t": "Google Play 商店页",
+        "u": "https://play.google.com/store/apps/details?id=slots.pcg.casino.games.free.android&hl=en&gl=US"
+      },
+      {
+        "k": "官方",
+        "t": "Cash Frenzy 帮助中心 · Game Features",
+        "u": "https://bolegames.helpshift.com/hc/en/15-cash-frenzy/section/119-game-features"
+      },
+      {
+        "k": "官方",
+        "t": "Cash Frenzy 帮助中心 · Bonus",
+        "u": "https://bolegames.helpshift.com/hc/en/15-cash-frenzy/faq/582-cash-frenzy-bonus/"
+      },
+      {
+        "k": "监管",
+        "t": "英国 ASA 裁定 A24-1241354 · SpinX：投诉成立。被诉广告是 Jackpot Crush 与 Wolf Run Eclipse，不是这两款",
+        "u": "https://www.asa.org.uk/rulings/spinx-games-ltd-a24-1241354-spinx-games-ltd.html"
+      },
+      {
+        "k": "诉讼（二手）",
+        "t": "SpinX Games 集体诉讼与和解（二手整理）",
+        "u": "https://settlementinsight.com/spinx-games-lawsuit"
+      },
+      {
+        "k": "媒体",
+        "t": "Udonis · Cash Frenzy Monetization",
+        "u": "https://www.blog.udonis.co/mobile-marketing/mobile-games/cash-frenzy-monetization"
+      },
+      {
+        "k": "媒体",
+        "t": "Game Developer · Netmarble 收购 SpinX（21.9 亿美元）",
+        "u": "https://www.gamedeveloper.com/business/netmarble-acquires-spinx-games-for-2-19-billion-to-expand-into-social-casino-ge"
+      }
+    ],
+    "lotsa": [
+      {
+        "k": "商店",
+        "t": "Google Play 商店页",
+        "u": "https://play.google.com/store/apps/details?id=com.diamondlife.slots.vegas.free&hl=en&gl=US"
+      },
+      {
+        "k": "官方",
+        "t": "Lotsa Slots 帮助中心 · Game Features",
+        "u": "https://bolegames.helpshift.com/hc/en/17-lotsa-slots/section/72-game-features"
+      },
+      {
+        "k": "官方",
+        "t": "Lotsa Slots 帮助中心 · Wheel Bonus",
+        "u": "https://bolegames.helpshift.com/hc/en/17-lotsa-slots/faq/170-wheel-bonus/"
+      },
+      {
+        "k": "监管",
+        "t": "英国 ASA 裁定 A24-1241354 · SpinX：投诉成立。被诉广告是 Jackpot Crush 与 Wolf Run Eclipse，不是这两款",
+        "u": "https://www.asa.org.uk/rulings/spinx-games-ltd-a24-1241354-spinx-games-ltd.html"
+      }
+    ],
+    "crazyfox": [
+      {
+        "k": "商店",
+        "t": "Google Play 商店页",
+        "u": "https://play.google.com/store/apps/details?id=com.gworld.crazyspin"
+      },
+      {
+        "k": "官方",
+        "t": "Crazy Fox 官网与 FAQ",
+        "u": "https://crazyfoxgame.com"
+      },
+      {
+        "k": "商店",
+        "t": "Google Play · ASTAK Technology 开发者页",
+        "u": "https://play.google.com/store/apps/dev?id=7388114521835780492"
+      }
+    ],
+    "toptycoon": [
+      {
+        "k": "商店",
+        "t": "Google Play 商店页（开发者显示为 Topzest Games）",
+        "u": "https://play.google.com/store/apps/details?id=com.monopoly.dream.idle.king"
+      },
+      {
+        "k": "媒体",
+        "t": "扬帆出海 · 上线与放量节奏",
+        "u": "https://www.yfchuhai.com/article/10226505.html"
+      },
+      {
+        "k": "媒体",
+        "t": "AppGrowing · 上线三个月流水",
+        "u": "https://appgrowing.net/blog/top_tycoon"
+      },
+      {
+        "k": "媒体",
+        "t": "白鲸出海 · 2025 年 9 月出海收入榜",
+        "u": "https://www.baijing.cn/article/54471"
+      },
+      {
+        "k": "媒体",
+        "t": "游戏日报 · 腾讯、途游投资",
+        "u": "https://enjoyglobal.net/detail/news/2026111001"
+      },
+      {
+        "k": "媒体",
+        "t": "GameRefinery · 2025 年 11 月市场回顾",
+        "u": "https://www.gamerefinery.com/mobile-game-market-review-november-2025"
+      },
+      {
+        "k": "媒体",
+        "t": "Naavik · Dissecting Scopely's Mobile Empire",
+        "u": "https://naavik.co/digest/dissecting-scopelys-mobile-empire"
+      }
+    ],
+    "hof": [
+      {
+        "k": "官方",
+        "t": "House of Fun 官网",
+        "u": "https://www.houseoffun.com"
+      }
+    ],
+    "jackpotmaster": [
+      {
+        "k": "商店",
+        "t": "Google Play 商店页",
+        "u": "https://play.google.com/store/apps/details?id=com.jmsgame.jackpotmastercasino"
+      },
+      {
+        "k": "官方",
+        "t": "服务条款（退款条款）",
+        "u": "https://www.jackpotmasterslots.com/terms.html"
+      },
+      {
+        "k": "监管",
+        "t": "英国 ASA 裁定 A24-1241355 · Zeroo Gravity：投诉成立。被诉广告是 Cash Tornado 与 Jackpot Masters",
+        "u": "https://www.asa.org.uk/rulings/zeroo-gravity-games-llc-a24-1241355-zeroo-gravity-games-llc.html"
+      },
+      {
+        "k": "诉讼",
+        "t": "Ochoa v. Zeroo Gravity Games 和解官网（Sara Ochoa 等诉 Zeroo Gravity）",
+        "u": "https://www.zeroogravitygamessettlement.com"
+      }
+    ],
+    "coinmaster": [
+      {
+        "k": "官方",
+        "t": "Moon Active 官网（发行商）",
+        "u": "https://www.moonactive.com"
+      },
+      {
+        "k": "媒体",
+        "t": "Deconstructor of Fun · What Happened to Coin Master After Monopoly GO!",
+        "u": "https://www.deconstructoroffun.com/blog/2025/7/25/what-happened-to-coin-master-after-monopoly-go"
+      }
+    ],
+    "monopolygo": [
+      {
+        "k": "官方",
+        "t": "Scopely 新闻室 · 哈利 · 波特联动（2025-12-10）",
+        "u": "https://www.scopely.com/en/news/scopely-expands-the-universe-of-blockbuster-mobile-game-monopoly-go-with-magical-new-harry-potter-collaboration"
+      },
+      {
+        "k": "媒体",
+        "t": "PocketGamer.biz · 终身流水超 80 亿美元",
+        "u": "https://www.pocketgamer.biz/monopoly-go-surpasses-8-billion-in-lifetime-player-spending"
+      },
+      {
+        "k": "媒体",
+        "t": "PocketGamer.biz · 最快破 60 亿美元",
+        "u": "https://www.pocketgamer.biz/scopelys-monopoly-go-fastest-mobile-game-to-hit-6-billion"
+      },
+      {
+        "k": "攻略",
+        "t": "Deltia's Gaming · Bank Heist 指南",
+        "u": "https://www.deltiasgaming.com"
+      }
+    ]
+  },
+  "lenses": [
+    {
+      "n": "第一性原理",
+      "en": "First Principles",
+      "say": "剥到最底下，这类产品不可替的核心只有一件事：<b>用随机奖励换时间</b>。村庄、卡册、通行证都是在给它续命。判断一个系统该不该留，看它是否让「换时间」这件事更成立。"
+    },
+    {
+      "n": "系统思维",
+      "en": "Systems Thinking",
+      "say": "弹窗多不是弹窗的问题。活动排期叠加 → 入口增加 → 断档时无内容可推 → 只能推促销。只砍弹窗数量，它会在别处长回来。"
+    },
+    {
+      "n": "概率思维",
+      "en": "Probabilistic Thinking",
+      "say": "「越玩越难」的体感来自多层随机的叠加：转轴一层、奖励档位一层、活动加成再一层。单层概率可以合规，三层叠完，玩家感受到的是操控。"
+    },
+    {
+      "n": "复利思维",
+      "en": "Compounding",
+      "say": "收集册和图鉴是唯一会累积的资产。没有保底时，复利在最后一件上断掉，前面的投入反而变成逼付费的筹码。"
+    },
+    {
+      "n": "逆向思维",
+      "en": "Inversion",
+      "say": "不问怎么提升留存，问「怎么让玩家今天就卸载」：断供时只给商店、更新后清档、扣款金额不符、领奖前闪退。清单里的每一条都真实发生过。"
+    },
+    {
+      "n": "二阶思维",
+      "en": "Second-Order Thinking",
+      "say": "给收集加保底，一阶效应是最后一步的付费转化下降；二阶效应是差评减少、回流变多。要盯 30 日留存，不能盯 7 日流水。"
+    },
+    {
+      "n": "机会成本",
+      "en": "Opportunity Cost",
+      "say": "多做一档限时活动的代价，是玩家本可以喘口气的那两天。空档不是浪费，是下一次活动的定价基础。"
+    },
+    {
+      "n": "边际思维",
+      "en": "Marginal Thinking",
+      "say": "第 5 个活动入口、第 3 个连弹窗的边际收益已经接近零，边际厌恶还在涨。该问的是「再弹一次，多赚多少」。"
+    },
+    {
+      "n": "均值回归",
+      "en": "Mean Reversion",
+      "say": "新手期的大奖是投放堆出来的高点，之后回归基线。回落本身正常，但玩家会把它读成「游戏变难了」，除非提前给出预期。"
+    },
+    {
+      "n": "帕累托",
+      "en": "Pareto",
+      "say": "可变比率一个模型覆盖 8 款游戏的前三大痛点。整改从这一格下手，比平均分给九个模型更快见效。"
+    },
+    {
+      "n": "奥卡姆剃刀",
+      "en": "Occam's Razor",
+      "say": "差评的最简解释通常不是「概率被暗调」，而是「资源耗尽时只给了一条路」。先用简单的解释去验证，再怀疑更复杂的。"
+    },
+    {
+      "n": "证实偏差",
+      "en": "Confirmation Bias",
+      "say": "玩家连输几十转后只记得没中奖的时刻。做拆解的人也一样，会偏向挑支持自己结论的评论——所以每格都标了证据等级，示意格明确写「没有一手数据」。"
+    },
+    {
+      "n": "认知偏误清单",
+      "en": "Biases",
+      "say": "这类产品用到的偏误可以列成表：锚定（划线原价）、损失厌恶（倒计时）、沉没成本（差一张卡）、赌徒谬误（再来一把）。列出来，是为了决定哪些该用、哪些不该用。"
+    },
+    {
+      "n": "峰终定律",
+      "en": "Peak–End Rule",
+      "say": "8 款游戏的会话终点是余额、骰子或体力耗尽。峰做得再高，终是「没钱了」，记忆里留下的就是这一个。"
+    },
+    {
+      "n": "福格 B=MAP",
+      "en": "Fogg Behaviour Model",
+      "say": "资源耗尽时，动机最高、能力最低。此刻推商店，是把能力问题当成动机问题来解。先给免费路，是把能力补回来。"
+    },
+    {
+      "n": "心智模型",
+      "en": "Mental Models",
+      "say": "玩家的心智模型是「我在赢钱」，产品的心智模型是「我在消耗虚拟币」。Jackpot Master 的差评主旋律，来自这两个模型的错位。"
+    },
+    {
+      "n": "能力圈",
+      "en": "Circle of Competence",
+      "say": "我没有内购数据和后台配置，所以 80 格标了示意，Lightning Link 有 27 格是推演。不越过能力圈下结论，是对读者负责。"
+    },
+    {
+      "n": "囚徒困境",
+      "en": "Prisoner's Dilemma",
+      "say": "Club 为了赛事成绩踢掉免费玩家，对单个 Club 是理性的；所有 Club 都这么做，社交体验整体变差，免费玩家无处可去。"
+    },
+    {
+      "n": "代理问题",
+      "en": "Agency Problem",
+      "say": "买量素材承诺的是 A，游戏交付的是 B。营销和产品各自完成了自己的指标，口碑的代价由两边共同承担，却不属于任何一边。"
+    },
+    {
+      "n": "反脆弱",
+      "en": "Antifragility",
+      "say": "做得好的系统会从「中断」里获益：断供前的续玩预案、更新前的存档快照、活动之间的空档。中断越多，这些机制的价值越高。"
+    },
+    {
+      "n": "幸存者偏差",
+      "en": "Survivorship Bias",
+      "en2": "补充",
+      "say": "10 款在美区 App Store 的评分都在 4.5 以上，Jackpot Master 是 4.87。评分高和差评集中并不矛盾：打分的人和投诉的人不是同一群。看评分判断口碑，会被留下来的人误导。"
+    },
+    {
+      "n": "古德哈特定律",
+      "en": "Goodhart's Law",
+      "en2": "补充",
+      "say": "弹窗的点击率一旦成为指标，优化方向就是弹得更准、更勤，而不是让玩家不需要弹窗。指标达成，体验变差。"
+    },
+    {
+      "n": "约束理论",
+      "en": "Theory of Constraints",
+      "en2": "补充",
+      "say": "这类游戏的瓶颈不是内容量，是资源产出速度。转数回复多快、断供后等多久，决定了所有内容的消耗节奏。加内容不松瓶颈，只是让排队更长。"
+    }
+  ],
+  "corrections": [
+    {
+      "d": "2026-12-02",
+      "t": "<b>Jackpot Master 的发行方</b>：初稿写成了网石系。核实后是 Zeroo Gravity Games，网石系的同类产品叫 Jackpot World。已改。"
+    },
+    {
+      "d": "2026-12-02",
+      "t": "<b>Slotomania 的 Sloto Club 清零周期</b>：初稿写「按月评估」。核实后是状态点数按年清零，按月清零的是 Dash Points。已改。"
+    },
+    {
+      "d": "2026-12-02",
+      "t": "<b>Crazy Fox 的同名条目</b>：Google Play 上另有一个「Crazy Fox Studio」，评分 3.0，我曾误当成它。正确的是 ASTAK Technology 发行的「Crazy Fox - Big Win」。"
+    },
+    {
+      "d": "2026-12-03",
+      "t": "<b>Jackpot Master 的品类</b>：派活时我写成了「转盘建村类」。实际是高通胀老虎机加推币机、弹珠台、宾果、乐透四类副玩法。已按核实数据重写。"
+    },
+    {
+      "d": "2026-12-03",
+      "t": "<b>RICE 排序与页脚不一致</b>：严格校验发现部分游戏的 RICE 表没按得分降序，Top Tycoon 页脚写的「榜首」与表里的第一名不符。已归一化系数并重排，页脚改为「回滚快照」。"
+    },
+    {
+      "d": "2026-12-14",
+      "t": "<b>Top Tycoon 的 iOS 卖家</b>：12 月初的调研记录为 BeheFun Games Limited。今天查询 iTunes 接口，美、英、日、澳、港五个区都显示 Topzest Games Limited（v1.0.15，2026-12-03 发布）。本站以商店当前显示为准；两者是关联主体一说仍属推断。"
+    },
+    {
+      "d": "2026-12-14",
+      "t": "<b>ASA 裁定的归属与理由</b>：上线前对照裁定原文，发现两处转述不准。SpinX 那份（A24-1241354）的被诉广告是 Jackpot Crush 与 Wolf Run Eclipse，不是 Cash Frenzy 或 Lotsa Slots；Zeroo Gravity 那份（A24-1241355）裁定的是广告暗示可赢取并提现真钱，不是中奖难度。来源清单与正文已按原文改写。"
+    },
+    {
+      "d": "2026-12-14",
+      "t": "<b>商店数据</b>：评分与评分人数每天都变。全站统一用 2026-12-14 的查询值，页面底部给了复现命令。"
+    },
+    {
+      "d": "2026-12-14",
+      "t": "<b>SpinX 和解的出处</b>：调研简报把和解条款标成了「已核实」，但唯一来源是二手整理站 Settlement Insight。本站改为注明二手来源，不计入一手证据。"
+    }
+  ],
+  "readings": [
+    {
+      "t": "Deconstructor of Fun",
+      "u": "https://www.deconstructoroffun.com",
+      "s": "长文拆解，社交博彩品类的基本盘"
+    },
+    {
+      "t": "GameRefinery Analyst Bulletin",
+      "u": "https://www.gamerefinery.com/mobile-game-market-review-december-2025",
+      "s": "月度市场回顾"
+    },
+    {
+      "t": "PocketGamer.biz",
+      "u": "https://www.pocketgamer.biz",
+      "s": "流水与买量报道"
+    },
+    {
+      "t": "Naavik",
+      "u": "https://naavik.co/digest/dissecting-scopelys-mobile-empire",
+      "s": "Scopely 产品矩阵"
+    },
+    {
+      "t": "Udonis · Cash Frenzy Monetization",
+      "u": "https://www.blog.udonis.co/mobile-marketing/mobile-games/cash-frenzy-monetization",
+      "s": "商业化拆解"
+    },
+    {
+      "t": "英国 ASA 裁决库",
+      "u": "https://www.asa.org.uk",
+      "s": "广告监管的一手记录"
+    }
+  ]
+}

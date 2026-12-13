@@ -1,0 +1,74 @@
+/* 42 维度 × 8 板型样式（附加在 boards.css 之上） */
+.dk-verdict .v-in{gap:14px}
+.dk-ft .tag.hot-tag{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.dk-verdict .v-in b{position:static;background:none;color:var(--ink);padding:0 2px 2px 0;margin-right:4px;transform:none;border-radius:0;border-bottom:3px solid var(--ink);font-size:24px;letter-spacing:1px;flex:none}
+.dk-verdict .v-in .vt{position:static;flex:none}
+.dk-hd{top:28px}
+.dk-hd .ttl{font-size:68px}
+.dk-hd .sub{margin-top:11px;font-size:20px}
+.dk-hd .hd-r{margin-top:10px}
+.dk-hd .stamp{width:340px}
+.dk-hd .stamp-t b{font-size:26px;letter-spacing:2px}
+.dk-hd .stamp-t span{font-size:15px}
+.dk-verdict{top:156px}
+.dk-verdict .v-in{font-size:19px}
+.dk-ft{top:1032px}
+/* 维度卡通用 */
+.dcard{position:absolute;color:var(--ink)}
+.dcard .cf{position:absolute;left:0;top:0}
+.dcard.r1{transform:rotate(.25deg)}
+.dcard.r2{transform:rotate(-.22deg)}
+.dch{position:absolute;left:16px;top:10px;right:14px;height:34px;display:flex;align-items:center;gap:8px}
+.dch .dn{font-family:'BH';font-size:19px;opacity:.55;flex:none}
+.dch .dt{font-family:'MSZ';font-weight:400;font-size:25px;letter-spacing:1.2px;line-height:1;margin-top:-2px;white-space:nowrap;flex:none}
+.dch .den{font-family:'BH';font-size:13.5px;opacity:.58;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.dch .ev{margin-left:auto;font-size:12px;line-height:18px;padding:0 7px;border:1.4px solid currentColor;border-radius:10px 4px 9px 4px/4px 9px 4px 10px;white-space:nowrap;flex:none;opacity:.85}
+.dch .ev.ev-fact{background:var(--ink);color:var(--paper);border-color:var(--ink);opacity:1}
+.dch .ev.ev-mock{border-style:dashed}
+.viz{position:absolute;left:16px;top:48px;overflow:visible}
+.viz svg{display:block;width:100%;height:100%;overflow:visible}
+.dsep{position:absolute;left:18px;right:18px;border-top:1.3px dashed var(--ink3);opacity:.55}
+.dcard p{position:absolute;left:18px;right:16px;margin:0}
+/* 3x2 布局（592×440，SVG 560×176）；三段正文各留 2 行，段间 13px 余量 */
+.dcard.g32{width:592px;height:404px}
+.dcard.g32 .viz{width:560px;height:176px}
+.dcard.g32 .dsep{top:228px}
+.dcard.g32 p{font-size:15px;line-height:1.35}
+.dcard.g32 p.obs{top:236px;color:var(--ink2)}
+.dcard.g32 p.pain{top:288px;font-weight:500;color:var(--ink)}
+.dcard.g32 p.act{top:340px;color:var(--ink)}
+/* 3x1 高卡（592×806，SVG 560×474）；三段各留 3 行 */
+.dcard.g31{width:592px;height:806px}
+.dcard.g31 .dch{top:12px;height:36px}
+.dcard.g31 .viz{top:54px;width:560px;height:474px}
+.dcard.g31 .dsep{top:538px}
+.dcard.g31 p{font-size:16.5px;line-height:1.42}
+.dcard.g31 p.obs{top:550px;color:var(--ink2)}
+.dcard.g31 p.pain{top:640px;font-weight:500;color:var(--ink)}
+.dcard.g31 p.act{top:730px;color:var(--ink)}
+/* 2x2 宽卡（896×440，SVG 864×178） */
+.dcard.g22{width:896px;height:404px}
+.dcard.g22 .viz{width:864px;height:178px}
+.dcard.g22 .dsep{top:230px}
+.dcard.g22 p{font-size:15.8px;line-height:1.36}
+.dcard.g22 p.obs{top:238px;color:var(--ink2)}
+.dcard.g22 p.pain{top:290px;font-weight:500;color:var(--ink)}
+.dcard.g22 p.act{top:342px;color:var(--ink)}
+/* 卡片内标签略微收小以适配三段正文 */
+.dcard .lb{font-size:13px;line-height:18px;height:18px;padding:0 11px 0 6px;margin-right:5px;top:-1px}
+/* 全景工具地图（4 列岗位） */
+.tm-col{position:absolute;top:176px;width:440px;height:842px;color:var(--ink)}
+.tm-col .cf{position:absolute;left:0;top:0}
+.tm-h{position:absolute;left:16px;top:12px;right:14px;height:58px;display:flex;align-items:center;gap:8px;border-bottom:1.8px solid currentColor;padding-bottom:6px}
+.tm-h b{font-family:'MSZ';font-weight:400;font-size:29px;letter-spacing:1.5px;white-space:nowrap}
+.tm-h span{font-family:'BH';font-size:12px;opacity:.62;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.tm-h em{margin-left:auto;font-style:normal;font-size:12.5px;border:1.4px solid currentColor;border-radius:10px;padding:0 7px;line-height:20px;white-space:nowrap;flex:none}
+.tm-body{position:absolute;left:16px;right:14px;top:82px;bottom:12px;display:flex;flex-direction:column;gap:10px}
+.tm-sec{font-family:'MSZ';font-size:22px;letter-spacing:1.5px;display:flex;align-items:center;gap:8px;margin-top:6px}
+.tm-sec span{font-family:'BH';font-size:12px;opacity:.6;border:1px dashed currentColor;padding:0 6px;border-radius:6px}
+.tm-list{display:flex;flex-direction:column;gap:7px;flex:1}
+.tm-item{display:flex;align-items:baseline;gap:8px;font-size:15.5px;line-height:1.5;padding:4px 6px;border-bottom:1px dotted var(--ink3);flex:1}
+.tm-item:last-child{border-bottom:none}
+.tm-item i{font-style:normal;font-size:13.5px;opacity:.55;width:22px;flex:none}
+.tm-item b{font-weight:500;white-space:nowrap;flex:none}
+.tm-item s{text-decoration:none;color:var(--ink2);font-size:13.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
